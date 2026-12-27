@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net7.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <NoWarn>CS0169;CS0649;CS0414;CS0067</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../Plugin.cs;../Rules.cs;../Inventory.cs;../Defense.cs" />
+  </ItemGroup>
+</Project>
+

@@ -1,0 +1,20 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+ <PropertyGroup>
+  <TargetFramework>netstandard2.1</TargetFramework>
+  <Version>0.1.2</Version>
+  <DisableImplicitFrameworkReferences>true</DisableImplicitFrameworkReferences>
+  <NoStdLib>true</NoStdLib>
+  <DebugType>none</DebugType>
+  <Managed Condition="'$(Managed)'==''">$(GameDir)\NuclearOption_Data\Managed</Managed>
+  <CoreDir Condition="'$(CoreDir)'==''">$(GameDir)\BepInEx\core</CoreDir>
+ </PropertyGroup>
+ <ItemGroup>
+  <Compile Remove="Tests/**/*.cs" />
+  <Reference Include="$(Managed)\mscorlib.dll;$(Managed)\System.dll;$(Managed)\System.Core.dll;$(Managed)\netstandard.dll;$(Managed)\Assembly-CSharp.dll;$(Managed)\Mirage.dll;$(Managed)\Rewired_Core.dll;$(Managed)\Unity.TextMeshPro.dll;$(Managed)\UnityEngine.UI.dll;$(Managed)\UnityEngine.dll;$(Managed)\UnityEngine.*Module.dll;$(CoreDir)\BepInEx.dll">
+   <Private>false</Private>
+  </Reference>
+ </ItemGroup>
+</Project>
+
+
+
